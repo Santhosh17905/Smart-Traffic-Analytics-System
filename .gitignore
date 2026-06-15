@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+logs/*.csv
+
+# Outputs
+outputs/recordings/*.mp4
+outputs/screenshots/*.jpg
+outputs/screenshots/*.png
+outputs/heatmaps/*.jpg
+outputs/heatmaps/*.png
+
+# Model Files
+*.pt
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Temporary
+*.tmp
+*.temp
+
+# Build
+build/
+dist/
+*.egg-info/
+
+# Environment Variables
+.env
+
+*.xml
+assets
